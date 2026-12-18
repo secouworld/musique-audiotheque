@@ -20,8 +20,16 @@ Projets logiciels pour organiser des bibliothèques musicales.
 - `scripts/` : squelette utilitaire (Utilitaires)
 - `assets/` : emplacement de ressources (Autre)
 
-## Statut
-🚧 Squelette prévu — fonctionnalités non implémentées. Synchronisé avec GITHUB_PROJECTS_SYNC.md.
+## État
+Les albums, listes de lecture et métadonnées restent des fonctionnalités à
+développer; elles ne sont pas implémentées dans ce dépôt.
+
+## Guide pratique
+- [Classer sa musique avec MusicBrainz Picard](TUTORIEL.md)
+- [Fiche de contrôle d’un lot audio](docs/fiche-lot-audio.md)
+
+Le dépôt ne distribue pas de musique. Vérifiez les droits sur les fichiers
+avant toute modification ou diffusion.
 
 ## Classement et suivi
 
