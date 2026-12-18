@@ -1,12 +1,10 @@
 # Nouvelles catégories — Musique
 
-Projets logiciels pour organiser des bibliothèques musicales.
-
 **Catégorie :** Logiciel  
-**Couverture :** Musique, audio et playlists
+**Couverture :** Organisation locale de fichiers audio appartenant à l’utilisateur
 
-## Pistes prévues
+## Outil disponible
 
-- Albums, listes de lecture et métadonnées
+- `examples/controle-lot/` : checklist manuelle de sauvegarde et de droits, basée uniquement sur le nom et la taille exposés par le navigateur.
 
-Ce dépôt contient un squelette de démarrage. Les pistes ci-dessus ne sont pas des fonctionnalités implémentées.
+La page ne lit, ne modifie ni ne téléverse aucun média. Les extensions sont indicatives; les cases à cocher ne constituent pas une preuve. Voir [`GUIDE-CONTROLE-LOT.md`](GUIDE-CONTROLE-LOT.md).

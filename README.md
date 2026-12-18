@@ -4,52 +4,20 @@
 📁 **Secteur :** Nouvelles catégories — Musique  
 🔗 **Lien :** https://github.com/secouworld/musique-audiotheque
 
-## Description
-Projets logiciels pour organiser des bibliothèques musicales.
+## Checklist locale de lot audio
 
-## Domaines / Métiers / Consoles concernés
-- Musique
-- audio et playlists
+`examples/controle-lot/` dresse une liste des noms, extensions et tailles de fichiers choisis par l’utilisateur, puis permet de cocher manuellement les vérifications de sauvegarde et de droits, et d’exporter un rapport CSV. L’outil ne lit pas le contenu des fichiers, ne les modifie ni ne les téléverse.
 
-## Fonctionnalités prévues
-- Albums, listes de lecture et métadonnées
+Ouvrir `examples/controle-lot/index.html` directement ou lancer `python src/main.py` depuis la racine, puis visiter `http://127.0.0.1:8000/examples/controle-lot/`. Le serveur local n’écoute que sur `127.0.0.1`.
 
-## Structure du dépôt
-- `docs/` : documentation associée
-- `src/` : squelette du code principal (Logiciel)
-- `scripts/` : squelette utilitaire (Utilitaires)
-- `assets/` : emplacement de ressources (Autre)
+## Guides et ressources
 
-## État
-Les albums, listes de lecture et métadonnées restent des fonctionnalités à
-développer; elles ne sont pas implémentées dans ce dépôt.
-
-## Guide pratique
 - [Classer sa musique avec MusicBrainz Picard](TUTORIEL.md)
 - [Fiche de contrôle d’un lot audio](docs/fiche-lot-audio.md)
+- [Guide de la checklist locale](docs/GUIDE-CONTROLE-LOT.md)
+- [Ressources open source et téléchargements officiels](RESSOURCES.md)
+- [Tests](tests/batch.test.cjs)
 
-Le dépôt ne distribue pas de musique. Vérifiez les droits sur les fichiers
-avant toute modification ou diffusion.
+Le dépôt ne distribue pas de musique et n’accorde aucun droit de modification ou diffusion. La checklist est une déclaration manuelle, pas une preuve de sauvegarde ou de licence.
 
-## Classement et suivi
-
-- **Catégorie :** Logiciel
-- **Secteur :** Nouvelles catégories — Musique
-- **Lien :** https://github.com/secouworld/musique-audiotheque
-- **Description :** Projets logiciels pour organiser des bibliothèques musicales.
-
-## Fonctionnalités prévues
-
-- Albums, listes de lecture et métadonnées
-
-## Structure
-
-- `docs/` : documentation du projet
-- `src/` : squelette logiciel prévu, le cas échéant
-- `scripts/` : squelette utilitaire prévu, le cas échéant
-- `assets/` : emplacement de ressources à ajouter, le cas échéant
-
-## Statut
-
-Squelette de démarrage uniquement; les fonctionnalités listées sont prévues et ne sont pas déclarées comme implémentées.
 Suivi central : https://github.com/secouworld/github-sync/blob/main/GITHUB_PROJECTS_SYNC.md

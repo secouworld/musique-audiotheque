@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Prépare une liste de contrôle locale pour un lot de fichiers audio.">
+    <title>Contrôle d’un lot audio — local</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main>
+      <header>
+        <p class="eyebrow">Outil local · gratuit · sans compte</p>
+        <h1>Contrôle d’un lot audio</h1>
+        <p>Préparez une liste de vérification avant d’organiser vos propres fichiers avec un outil comme MusicBrainz Picard.</p>
+      </header>
+
+      <section class="panel" aria-labelledby="select-heading">
+        <h2 id="select-heading">Sélectionner des fichiers</h2>
+        <label class="picker">Fichiers audio à inventorier
+          <input id="audio-files" type="file" accept="audio/*,.aac,.aiff,.flac,.m4a,.mp3,.ogg,.opus,.wav,.wma" multiple>
+        </label>
+        <p class="notice">La page ne lit que les noms et tailles exposés par le sélecteur de fichiers. Elle ne lit pas les octets, balises ou pistes, ne modifie aucun fichier et ne téléverse rien.</p>
+      </section>
+
+      <section class="panel" aria-labelledby="review-heading">
+        <h2 id="review-heading">Revue manuelle</h2>
+        <p>Cochez les confirmations après vérification personnelle. L’outil ne contrôle ni la sauvegarde ni les droits.</p>
+        <p id="status" role="status" aria-live="polite"></p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Fichier</th>
+                <th scope="col">Type présumé</th>
+                <th scope="col">Taille</th>
+                <th scope="col">Sauvegarde</th>
+                <th scope="col">Droits</th>
+              </tr>
+            </thead>
+            <tbody id="file-rows"></tbody>
+          </table>
+        </div>
+        <button id="export-csv" class="secondary" type="button" disabled>Exporter le rapport CSV</button>
+      </section>
+
+      <footer>
+        <p>Les informations disparaissent à la fermeture ou à l’actualisation. L’extension de fichier est indicative et ne vérifie pas le format réel. Faites une sauvegarde indépendante et vérifiez les licences et autorisations avant toute modification ou diffusion.</p>
+      </footer>
+    </main>
+    <script src="../../src/batch.js"></script>
+    <script src="../../src/app.js"></script>
+  </body>
+</html>
